@@ -2,87 +2,139 @@
 <html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #5cc10f 0%, #07e8c683 100%);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-container {
+            background:transparent;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(199, 101, 101, 0.2);
+            width: 300px;
+        }
+
+        .login-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .login-container input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .login-container button {
+            width: 100%;
+            padding: 10px;
+            background: #4facfe;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .login-container button:hover {
+            background: #007bff;
+        }
+
+        .login-container p {
+            text-align: center;
+            margin-top: 10px;
+        }
+    </style>
+ 
 </head>
 
-<body bgcolor="mistyrose">
-    <form>
-        <table align="center" border="1" cellspacing="0" cellpadding="10">
-            <td colspan="2" align="center">
-            </td>
-            </tr>
+<body style="background-color: rgb(168, 225, 229);">
+    <form onsubmit="return checkPassword()">
+        <table align="center" border="0" cellspacing="0" cellpadding="7"style="background-color: transparent;
+             padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(96, 16, 16, 0.2);
+            width: 300px; " >
+            <td colspan="0" align="center"></td>
             <tr>
-                <td colspan="2" align="center">
-                    <h3 style="background-color: rgb(177, 158, 185);">sign up</h3>
+                <td colspan="0" align="centr">
+                    <h3>Registration form  </h3>
                 </td>
             </tr>
 
-            <fieldset style="background-color: rgb(177, 158, 185);">
+           
                 <tr>
-                    <td> name</td>
-                    <td><input type="text" name="student_name"></td>
+                    
+            
+                    <td><input type="text" name="student_name" placeholder="name" required style="background-color: transparent;"  ></td>
                 </tr>
 
                 <tr>
-                    <td>email</td>
-                    <td><input type="text" name="email"></td>
+                    
+                    <td><input type="text" name="email" placeholder="e-mail" required style="background-color: transparent;"></td>
                 </tr>
                 <tr>
-                    <td>password</td>
-                    <td><input type="password" name="password"></td>
+                    
+                    <td><input type="password" id="password" placeholder="password" required style="background-color: transparent;"></td>
+                </tr>
+                 <tr>
+                    
+                    <td><input type="password" id="confirmPassword" placeholder="confirm password" required style="background-color: transparent;"></td>
                 </tr>
                 <tr>
-                    <td>state : </td>
+                
                     <td>
-                        <select name="state" id="state">
+                        <select name="state" id="state" required style="background-color: transparent;">
                         <option value="">Select state</option>
                         <option value="delhi">Delhi</option>
                         <option value="mumbai">Mumbai</option>
                         <option value="bangalore">Bangalore</option>
                         <option value="chennai">Chennai</option>
-                        <option value="kolkata">Kolkata</option>
+                        <option value="kolkata">Kolkatta</option>
                         <option value="hyderabad">Hyderabad</option>
                         <option value="pune">Pune</option>
                     </td>
                     </tr>
             <tr>
-               <h4> <td>GENDER : </td>  
+               
                 <td>
-                <input type="radio" name="gender" value="male"> Male
-                <input type="radio" name="gender" value="female"> Female
-                <input type="radio" name="gender" value="other"> Other
+                <input type="radio" name="admi" value="male"> male
+                </td>
+                </tr>
+
+                <tr>
+                <td>
+                <input type="radio" name="admi" value="female"> female</td>
+                
                 </td>
                 </h4>
             </td>
             </tr>
                 <tr>
-                    <td><input type="checkbox" name="checkbox"> I agree to the terms and conditions</td>
-                <td><input type="checkbox" name="checkbox"> I want to receive updates and notifications</td>
+                    <td><input type="checkbox" name="checkbox" required style="background-color: transparent;" > agree to all </td>
+                
             </tr>
                 </tr>
             <tr>
                 <td>
-                    <h1><input type="submit" value="Submit" style="background-color: rgb(53, 101, 62);"></td></h1>
-    
-                <td><h1><input type="reset" value="Reset" style="background-color: rgb(53, 101, 62);"></td></h1>
-            </tr>
-            <tr>
-                <td colspan="2" align="center">
-                    <h3 style="background-color: rgb(177, 158, 185);">Thank you for registering with us!</h3>
-               about us : <a href="https://www.innovatechs.com/about-us/">www.innoviz.com.in</a><br>
-               contact us : <a href="https://www.innovatechs.com/about-us/">+91-8976575687</a><br>
-               e mail : <a href="info@innoviz.com.in">info@innoviz.com.in</a>
-
-            </td>
-            </tr>
-            <tr>
-                <td colspan="2" align="center">
-                    <h3 style="background-color: rgb(177, 158, 185);">Follow us on social media:</h3>
-                    <a href="https://www.facebook.com/standrews.edu.in/">Facebook</a> |
-                    <a href="https://www.instagram.com/standrews.edu.in/">Instagram</a> |
-                    <a href="https://twitter.com/standrewsedu">Twitter</a>
+                    <input type="submit" value="Submit" style="background-color: transparent;" >
                 </td>
             </tr>
+            <script>
+            </script>
         </table>
     </fieldset>
+    </form>
 </body>
 </html>
